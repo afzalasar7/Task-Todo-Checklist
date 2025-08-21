@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Career Motivation Task Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Career Motivation Task Tracker</h1>
+    <p class="tagline">Stay motivated, track progress, and celebrate growth!</p>
+  </header>
+
+  <main>
+    <div id="tableContainer"></div>
+    <div id="uploader">
+  <label for="fileInput">Upload your Excel file:</label>
+  <input type="file" id="fileInput" accept=".xlsx" />
+  <label style="margin-left:1rem;">
+    <input type="checkbox" id="srCheckbox" /> Add Sr. No. column
+  </label>
+</div>
+
+
+    <div id="sheetSelectorContainer" class="hidden">
+      <label for="sheetSelector">Select Sheet:</label>
+      <select id="sheetSelector"></select>
+    </div>
+    <button id="resetBtn">Reset Progress</button>
+
+    <div id="quoteContainer" role="status" aria-live="polite"></div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Career Growth · Keep Learning, Keep Growing!</p>
+  </footer>
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
